@@ -1,0 +1,9 @@
+names:
+  0: RBC
+  1: WBC
+  2: Platelets
+nc: 3
+path: ./data/BCCD\BCCD
+test: JPEGImages
+train: JPEGImages
+val: JPEGImages

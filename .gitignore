@@ -1,0 +1,53 @@
+# Word 文档
+*.doc
+*.docx
+
+# PDF 文档
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 模型和数据文件
+*.pth
+*.pt
+*.h5
+*.pkl
+*.pickle
+*data/
+*results/
+*outputs/
+*.png
+*.jpg
+
+# 日志
+*.log
+logs/

@@ -1,0 +1,54 @@
+# 实验配置文件
+
+# 数据集配置
+dataset:
+  name: 'bccd'  # 可选: 'bccd', 'voc', 'coco'
+  root: './data/BCCD'
+  train_split: 'train'
+  val_split: 'val'
+  test_split: 'test'
+  num_classes: 3  # BCCD: 3类 (RBC, WBC, Platelets)
+  image_size: 640
+
+# 训练配置
+training:
+  batch_size: 8
+  num_epochs: 10
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  momentum: 0.9
+  num_workers: 4
+  device: 'cuda'  # 'cuda' or 'cpu'
+  
+# 模型配置
+models:
+  rcnn:
+    backbone: 'vgg16'
+    roi_size: 2000
+    iou_threshold: 0.5
+    
+  fast_rcnn:
+    backbone: 'vgg16'
+    roi_size: 2000
+    
+  faster_rcnn:
+    backbone: 'resnet50'
+    rpn_pre_nms_top_n_train: 2000
+    rpn_post_nms_top_n_train: 2000
+    
+  yolov5:
+    version: 'yolov5s'  # yolov5n, yolov5s, yolov5m, yolov5l, yolov5x
+    conf_threshold: 0.25
+    iou_threshold: 0.45
+
+# 评估配置
+evaluation:
+  conf_threshold: 0.5
+  iou_threshold: 0.5
+  
+# 结果保存路径
+paths:
+  checkpoints: './results/checkpoints'
+  logs: './results/logs'
+  metrics: './results/metrics'
+  visualizations: './results/visualizations'

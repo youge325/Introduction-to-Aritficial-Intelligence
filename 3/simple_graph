@@ -1,0 +1,21 @@
+// Computation Graph
+digraph {
+	rankdir=LR
+	node [fillcolor=lightblue shape=box style=filled]
+	2117950052128 [label="*
+shape: (1,)
+requires_grad: True" fillcolor=lightgreen]
+	2117950051936 [label="+
+shape: (1,)
+requires_grad: True" fillcolor=lightgreen]
+	2119553288800 [label="Variable
+shape: (1,)
+requires_grad: True" fillcolor=lightyellow]
+	2119553288944 [label="Variable
+shape: (1,)
+requires_grad: True" fillcolor=lightyellow]
+	2119553288944 -> 2117950052128
+	2117950051936 -> 2117950052128
+	2119553288944 -> 2117950051936
+	2119553288800 -> 2117950051936
+}

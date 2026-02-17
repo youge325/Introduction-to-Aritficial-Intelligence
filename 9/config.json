@@ -1,0 +1,10 @@
+{
+  "baidu_api_key": "46ff99ce6d27c5ecf70880390abe48654836a710",
+  "base_url": "https://api-nau28ap2a06855r5.aistudio-app.com/v1",
+  "model": "deepseek-r1:70b",
+  "knowledge_base_path": "./knowledge_base",
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "top_k": 3
+}
